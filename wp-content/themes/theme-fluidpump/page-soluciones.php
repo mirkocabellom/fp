@@ -25,7 +25,7 @@ $soluciones_url = fluidpump_page_url( 'soluciones' );
 			</nav>
 			<span class="section-eyebrow">Soluciones por industria</span>
 			<h1 id="solutionTitle">Edificios y Condominios</h1>
-			<p id="solutionIntro">Sistemas confiables de presurización y mantención para la continuidad del suministro de agua.</p>
+			<p id="solutionIntro">Venta y dimensionamiento de equipos para sistemas de impulsión, con instalación y mantención para asegurar la continuidad del suministro.</p>
 			<a id="solutionPrimaryCta" href="<?php echo esc_url( add_query_arg( 'categoria', 'estanques', $shop_url ) ); ?>" class="btn-hero-primary"><i class="fas fa-boxes-stacked"></i> Ver equipos relacionados</a>
 		</div>
 	</header>
@@ -33,7 +33,7 @@ $soluciones_url = fluidpump_page_url( 'soluciones' );
 	<nav class="industry-switcher" aria-label="<?php esc_attr_e( 'Seleccionar industria', 'fluidpump' ); ?>">
 		<div class="container site-container">
 			<a href="<?php echo esc_url( add_query_arg( 'industria', 'edificios', $soluciones_url ) ); ?>" data-industry-tab="edificios"><i class="fas fa-building"></i> Edificios y Condominios</a>
-			<a href="<?php echo esc_url( add_query_arg( 'industria', 'agricultura', $soluciones_url ) ); ?>" data-industry-tab="agricultura"><i class="fas fa-tractor"></i> Agricultura y Parcelas</a>
+			<a href="<?php echo esc_url( add_query_arg( 'industria', 'agricultura', $soluciones_url ) ); ?>" data-industry-tab="agricultura"><i class="fas fa-tractor"></i> Sector Agrícola</a>
 			<a href="<?php echo esc_url( add_query_arg( 'industria', 'industrias', $soluciones_url ) ); ?>" data-industry-tab="industrias"><i class="fas fa-industry"></i> Industrias y Plantas</a>
 		</div>
 	</nav>
@@ -54,12 +54,12 @@ $soluciones_url = fluidpump_page_url( 'soluciones' );
 				<div class="col-lg-6">
 					<div class="solution-panel">
 						<span class="section-eyebrow">Respuesta FluidPump</span>
-						<h2 id="responseTitle">Diseño, instalación y respaldo técnico</h2>
-						<p id="responseCopy">Evaluamos la operación, seleccionamos equipos adecuados y acompañamos el sistema durante su ciclo de vida.</p>
+						<h2 id="responseTitle">Equipos, ingeniería e instalación</h2>
+						<p id="responseCopy">Dimensionamos proyectos de impulsión, preparamos planimetría y suministramos equipos; la instalación y mantención en terreno respaldan cada solución.</p>
 						<div class="solution-service-list" id="serviceList">
-							<div><i class="fas fa-gauge-high"></i><span>Evaluación y dimensionamiento</span></div>
-							<div><i class="fas fa-screwdriver-wrench"></i><span>Instalación y puesta en marcha</span></div>
-							<div><i class="fas fa-calendar-check"></i><span>Mantención preventiva</span></div>
+							<div><i class="fas fa-gauge-high"></i><span>Dimensionamiento y planimetría</span></div>
+							<div><i class="fas fa-screwdriver-wrench"></i><span>Venta, instalación y puesta en marcha</span></div>
+							<div><i class="fas fa-calendar-check"></i><span>Contratos de mantención preventiva</span></div>
 						</div>
 					</div>
 				</div>
@@ -73,7 +73,7 @@ $soluciones_url = fluidpump_page_url( 'soluciones' );
 			<div>
 				<span class="section-eyebrow">Operación y respaldo técnico</span>
 				<h2>Equipos confiables, sistemas inspeccionados</h2>
-				<p>Una instalación hidráulica bien seleccionada y mantenida ayuda a sostener el caudal y la continuidad que exige cada aplicación.</p>
+				<p>Diseñamos sistemas hidráulicos y de impulsión según cada aplicación, incluyendo planimetría y alternativas con energías renovables. La instalación y mantención preventiva apoyan su continuidad operacional.</p>
 			</div>
 		</div>
 	</section>

@@ -278,29 +278,29 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!page) return;
     var industries = {
         edificios: {
-            title: 'Edificios y Condominios', intro: 'Sistemas confiables de presurización y mantención para la continuidad del suministro de agua.',
+            title: 'Edificios y Condominios', intro: 'Venta y dimensionamiento de equipos para sistemas de impulsión, con instalación y contratos de mantención preventiva de salas de bombas.',
             challengeTitle: 'Continuidad, presión y eficiencia en cada edificio', challenge: 'Las variaciones de demanda, las fallas inesperadas y la falta de mantención pueden interrumpir el suministro y afectar a toda una comunidad.',
             points: ['Presión estable en todos los pisos y horarios.', 'Menos detenciones imprevistas y costos de emergencia.', 'Equipos dimensionados para la demanda real del edificio.'],
-            responseTitle: 'Diseño, instalación y respaldo técnico', response: 'Evaluamos la operación, seleccionamos equipos adecuados y acompañamos el sistema durante su ciclo de vida.',
-            services: [['fa-gauge-high','Evaluación y dimensionamiento'],['fa-screwdriver-wrench','Instalación y puesta en marcha'],['fa-calendar-check','Mantención preventiva']],
+            responseTitle: 'Equipos, ingeniería e instalación', response: 'Dimensionamos sistemas de impulsión, preparamos planimetría y suministramos equipos; la instalación y mantención en terreno respaldan cada solución.',
+            services: [['fa-gauge-high','Dimensionamiento y planimetría'],['fa-screwdriver-wrench','Venta e instalación de equipos'],['fa-calendar-check','Contratos de mantención preventiva']],
             category: 'estanques', productsIntro: 'Presurización, reserva y control para salas de bombas y redes comunitarias.',
             products: [['fa-water','Estanques y presurización','Sistemas hidroneumáticos, estanques y accesorios de presión.','estanques'],['fa-sliders','Tableros y control','Protección y automatización para equipos de presión.','tableros'],['fa-gears','Bombas de superficie','Alternativas para redes de abastecimiento y refuerzo.','superficie']], image: window.fluidpumpData.themeUrl + '/assets/img/pexels-1.jpg'
         },
         agricultura: {
-            title: 'Agricultura y Parcelas', intro: 'Bombeo confiable para pozos, riego y abastecimiento rural, con alternativas eficientes según la fuente de agua.',
+            title: 'Sector Agrícola', intro: 'Bombeo confiable para pozos, riego y abastecimiento agrícola, con alternativas eficientes según la fuente de agua.',
             challengeTitle: 'Disponibilidad de agua en condiciones exigentes', challenge: 'La profundidad del pozo, la distancia de impulsión y las variaciones estacionales exigen seleccionar correctamente cada componente.',
-            points: ['Captación adecuada a profundidad y caudal requerido.', 'Soluciones para riego y abastecimiento de parcelas.', 'Opciones de bombeo eficiente y preparación para sistemas solares.'],
-            responseTitle: 'Una solución ajustada al terreno', response: 'Revisamos fuente, caudal, altura y uso para proponer equipos y controles que respondan a las condiciones de la instalación.',
-            services: [['fa-ruler-combined','Evaluación de caudal y altura'],['fa-water','Selección de bombas para pozo'],['fa-solar-panel','Asesoría en bombeo solar y riego']],
-            category: 'pozo', productsIntro: 'Equipos para captación de agua, impulsión y riego en terrenos rurales.',
+            points: ['Captación adecuada a profundidad y caudal requerido.', 'Soluciones para riego y abastecimiento de predios agrícolas.', 'Opciones de bombeo eficiente y preparación para sistemas solares.'],
+            responseTitle: 'Ingeniería y equipos para el sector agrícola', response: 'Dimensionamos proyectos de impulsión según fuente, caudal y altura; suministramos e instalamos equipos y desarrollamos alternativas con energías renovables.',
+            services: [['fa-ruler-combined','Dimensionamiento y planimetría'],['fa-water','Venta e instalación para pozos'],['fa-solar-panel','Proyectos de energías renovables']],
+            category: 'pozo', productsIntro: 'Equipos para captación de agua, impulsión y riego en predios agrícolas.',
             products: [['fa-arrow-down','Bombas de pozo profundo','Equipos sumergibles para pozos y captaciones.','pozo'],['fa-faucet-drip','Bombas de superficie','Impulsión para riego, estanques y abastecimiento.','superficie'],['fa-microchip','Tableros y control','Protección y control para motores de bombeo.','tableros']], image: window.fluidpumpData.themeUrl + '/assets/img/pexels-2.jpg'
         },
         industrias: {
             title: 'Industrias y Plantas', intro: 'Sistemas hidráulicos, control y soporte técnico para proteger la continuidad de los procesos productivos.',
             challengeTitle: 'Confiabilidad para procesos que no pueden detenerse', challenge: 'Una falla de bombeo puede afectar producción, seguridad y continuidad. La selección de equipos y su control deben responder a cada proceso.',
             points: ['Selección técnica para condiciones de operación específicas.', 'Protecciones eléctricas y control de equipos.', 'Planificación de mantención y respuesta técnica especializada.'],
-            responseTitle: 'Ingeniería práctica y servicio en terreno', response: 'Apoyamos desde la evaluación de la aplicación hasta la puesta en marcha y mantención de los equipos instalados.',
-            services: [['fa-industry','Evaluación de aplicaciones hidráulicas'],['fa-bolt','Tableros eléctricos y control'],['fa-headset','Servicio técnico y mantención 24/7']],
+            responseTitle: 'Ingeniería, suministro y respaldo en terreno', response: 'Desarrollamos proyectos de impulsión con dimensionamiento, planimetría y suministro de equipos; completamos la solución con instalación y contratos de mantención.',
+            services: [['fa-industry','Dimensionamiento de sistemas de impulsión'],['fa-bolt','Planimetría, tableros y control'],['fa-headset','Instalación y mantención preventiva']],
             category: 'tableros', productsIntro: 'Control eléctrico y equipos de bombeo para aplicaciones industriales.',
             products: [['fa-microchip','Tableros y control','Protección, automatización y operación de equipos.','tableros'],['fa-gears','Bombas de superficie','Equipos para procesos y sistemas de circulación.','superficie'],['fa-droplet','Bombas de achique','Drenaje y manejo de aguas para instalaciones y faenas.','achique']], image: window.fluidpumpData.themeUrl + '/assets/img/pexels-3.jpg'
         }

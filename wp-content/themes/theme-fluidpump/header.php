@@ -37,8 +37,8 @@ defined( 'ABSPATH' ) || exit;
 		<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
 			<ul class="navbar-nav align-items-lg-center">
 				<li class="nav-item"><a class="nav-link<?php echo is_front_page() ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#inicio' ) ); ?>">Inicio</a></li>
-				<li class="nav-item"><a class="nav-link<?php echo is_page( 'soluciones' ) ? ' active' : ''; ?>" href="<?php echo esc_url( fluidpump_page_url( 'soluciones' ) ); ?>">Soluciones</a></li>
-				<li class="nav-item"><a class="nav-link<?php echo is_page( 'categorias' ) ? ' active' : ''; ?>" href="<?php echo esc_url( fluidpump_page_url( 'categorias' ) ); ?>">Catálogo</a></li>
+				<li class="nav-item"><a class="nav-link<?php echo is_page( 'soluciones' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#industrias' ) ); ?>">Soluciones</a></li>
+				<li class="nav-item"><a class="nav-link<?php echo is_page( 'categorias' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#tienda-banner' ) ); ?>">Catálogo</a></li>
 				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#servicios' ) ); ?>">Servicios</a></li>
 				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#contacto' ) ); ?>">Contacto</a></li>
 				<li class="nav-item ms-lg-2"><a class="nav-link btn-cta-nav" href="https://wa.me/56912345678"><i class="fas fa-bolt me-1"></i> Emergencia 24/7</a></li>

@@ -1,5 +1,6 @@
 <?php
 /** Site footer. @package FluidPump */
+defined( 'ABSPATH' ) || exit;
 ?>
 <footer class="footer">
 	<div class="container site-container">
@@ -8,7 +9,7 @@
 				<div class="mb-3">
 					<img src="<?php echo esc_url( get_template_directory_uri() . '/LOGO.png' ); ?>" alt="FluidPump" class="footer-logo">
 				</div>
-				<p>Soluciones integrales en equipos de bombeo y mantención industrial. Más de 8 años de experiencia respaldando a edificios, parcelas e industrias en Chile.</p>
+				<p>Soluciones integrales en sistemas de impulsión y mantención industrial. 8+ Años de Experiencia en venta, dimensionamiento e instalación para los sectores agrícola, industrial y domiciliario en Chile.</p>
 				<div class="social-links">
 					<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
 					<a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -28,11 +29,11 @@
 			<div class="col-lg-3 col-md-4">
 				<h5>Servicios</h5>
 				<ul>
-					<li><i class="fas fa-wrench"></i> Mantención Preventiva</li>
-					<li><i class="fas fa-tools"></i> Servicio Técnico</li>
-					<li><i class="fas fa-water"></i> Pozos Profundos</li>
-					<li><i class="fas fa-bolt"></i> Tableros Eléctricos</li>
-					<li><i class="fas fa-solar-panel"></i> Equipos Solares</li>
+					<li><i class="fas fa-wrench"></i> Contratos de Mantención de Salas de Bombas</li>
+					<li><i class="fas fa-tools"></i> Servicio Técnico de Bombas</li>
+					<li><i class="fas fa-water"></i> Sistemas y Proyectos de Impulsión</li>
+					<li><i class="fas fa-bolt"></i> Dimensionamiento, Planimetría y Control</li>
+					<li><i class="fas fa-solar-panel"></i> Proyectos de Energías Renovables</li>
 				</ul>
 			</div>
 			<div class="col-lg-3 col-md-4">
