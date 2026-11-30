@@ -42,9 +42,9 @@ $industries = array(
 		'image'       => 'pexels-1.jpg',
 		'kicker'      => 'Edificación',
 		'title'       => 'Edificios y Condominios',
-		'intro'       => 'Presurización y continuidad de servicio.',
+		'intro'       => 'Salas de bombas, presurización y mantención.',
 		'detail_title' => 'Sistemas confiables para cada comunidad',
-		'detail'      => 'Salas de bombas, equipos de presión constante y mantención preventiva para reducir fallas y asegurar el suministro.',
+		'detail'      => 'Suministro y dimensionamiento de equipos, presurización y contratos de mantención para asegurar el servicio en cada comunidad.',
 		'action'      => 'Explorar soluciones',
 	),
 	array(
@@ -52,9 +52,9 @@ $industries = array(
 		'image'       => 'pexels-2.jpg',
 		'kicker'      => 'Agua y riego',
 		'title'       => 'Sector Agrícola',
-		'intro'       => 'Captación, bombeo y eficiencia hídrica.',
+		'intro'       => 'Riego tecnificado, pozos profundos y bombeo solar.',
 		'detail_title' => 'Agua donde tu proyecto la necesita',
-		'detail'      => 'Pozos profundos, bombeo solar y soluciones de riego dimensionadas para cultivos y operaciones agrícolas.',
+		'detail'      => 'Dimensionamiento y suministro de equipos para riego tecnificado, pozos profundos y proyectos de bombeo solar agrícola.',
 		'action'      => 'Explorar soluciones',
 	),
 	array(
@@ -62,9 +62,9 @@ $industries = array(
 		'image'       => 'pexels-3.jpg',
 		'kicker'      => 'Operación industrial',
 		'title'       => 'Industrias y Plantas',
-		'intro'       => 'Control, potencia y soporte técnico.',
-		'detail_title' => 'Respaldo técnico para operaciones exigentes',
-		'detail'      => 'Sistemas hidráulicos, tableros eléctricos y servicio técnico 24/7 para mantener tus procesos en marcha.',
+		'intro'       => 'Suministro, dimensionamiento y control.',
+		'detail_title' => 'Equipos y proyectos para operaciones exigentes',
+		'detail'      => 'Apoyo en licitaciones, dimensionamiento, suministro de equipos y control para sistemas hidráulicos industriales.',
 		'action'      => 'Ver equipos y control',
 	),
 );
@@ -77,16 +77,16 @@ $industries = array(
 			<div class="row align-items-center">
 				<div class="col-lg-7">
 					<div class="hero-badge">
-						<i class="fas fa-water"></i> Equipos y soluciones de bombeo en Chile
+						<i class="fas fa-industry"></i> Tienda Industrial · Equipos y Proyectos en Todo Chile
 					</div>
-					<h1>Soluciones Integrales en <span>Sistemas de Impulsión</span> y Mantención Industrial</h1>
-					<p class="lead">Venta de equipos y proyectos con dimensionamiento y planimetría para redes industriales, agrícolas y domiciliarias en todo Chile. Sumamos instalación, contratos de mantención preventiva de salas de bombas y sistemas de impulsión, además de atención de emergencias.</p>
+					<h1>Equipamiento de Bombeo y Soluciones Integrales en Sistemas de Impulsión</h1>
+					<p class="lead">Dimensionamiento de proyectos, venta de equipos, instalación y contratos de mantención de salas de bombas. Red industrial, agrícola y domiciliaria en todo Chile, con respuesta inmediata ante emergencias.</p>
 					<div class="hero-buttons">
-						<a href="<?php echo esc_url( $categorias_url ); ?>" class="btn-hero-primary">
-							<i class="fas fa-layer-group"></i> Explorar Categorías
+						<a href="<?php echo esc_url( $shop_url ); ?>" class="btn-hero-primary">
+							<i class="fas fa-boxes-stacked"></i> Explorar Catálogo de Equipos
 						</a>
-						<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20equipos%20o%20consultar%20un%20proyecto" class="btn-hero-outline" target="_blank" rel="noopener noreferrer">
-							<i class="fab fa-whatsapp"></i> Cotizar o Consultar Proyecto
+						<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20o%20solicitar%20asesor%C3%ADa" class="btn-hero-outline" target="_blank" rel="noopener noreferrer">
+							<i class="fab fa-whatsapp"></i> Cotizar Proyecto o Asesoría
 						</a>
 					</div>
 				</div>
@@ -94,8 +94,8 @@ $industries = array(
 		</div>
 		<div class="hero-floating-card d-none d-lg-block">
 			<div class="card-icon"><i class="fab fa-whatsapp"></i></div>
-			<h5>Cotiza tu Equipo o Proyecto</h5>
-			<p>Consulta por equipos de bombeo, dimensionamiento y soluciones integrales para tu proyecto.</p>
+			<h5>Cotiza tu Equipo</h5>
+			<p>Te ayudamos a seleccionar el equipo adecuado y coordinamos despacho a todo Chile.</p>
 			<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20equipo%20o%20proyecto%20de%20bombeo" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
 				<i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
 			</a>
@@ -138,12 +138,42 @@ $industries = array(
 		</div>
 	</section>
 
+	<!-- TIENDA BANNER -->
+	<section class="tienda-banner section-padding" id="tienda-banner">
+		<svg class="hydraulic-wave dark-section-wave catalog-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 H1440 V26 C1260,58 1130,60 960,38 C770,13 650,10 470,38 C300,64 150,58 0,28 Z"></path></svg>
+		<div class="container site-container">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-7">
+					<span class="banner-badge">TIENDA ONLINE &amp; CATÁLOGO</span>
+					<h2>Tienda Industrial de Equipos de Bombeo y Sistemas de Impulsión</h2>
+					<p class="banner-desc">Explora un catálogo de 500–580 equipos, repuestos y soluciones para proyectos industriales, agrícolas y domiciliarios. Nuestro equipo te apoya con selección técnica y despacho a todo Chile.</p>
+					<ul class="category-tags">
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'pozo', $shop_url ) ); ?>"><i class="fas fa-water"></i> Bombas de Pozo Profundo</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'superficie', $shop_url ) ); ?>"><i class="fas fa-gears"></i> Bombas de Superficie</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'achique', $shop_url ) ); ?>"><i class="fas fa-droplet"></i> Achique y Drenaje</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'tableros', $shop_url ) ); ?>"><i class="fas fa-microchip"></i> Tableros y Control</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'estanques', $shop_url ) ); ?>"><i class="fas fa-gauge-high"></i> Estanques y Presurización</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'q', 'solar', $shop_url ) ); ?>"><i class="fas fa-solar-panel"></i> Bombeo Solar</a></li>
+						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'accesorios', $shop_url ) ); ?>"><i class="fas fa-screwdriver-wrench"></i> Accesorios e Insumos</a></li>
+					</ul>
+					<a href="<?php echo esc_url( $shop_url ); ?>" class="btn-tienda">Ir a la Tienda Completa <i class="fas fa-arrow-right"></i></a>
+					<a href="<?php echo esc_url( $categorias_url ); ?>" class="btn-hero-outline">Explorar por Categorías <i class="fas fa-arrow-right"></i></a>
+				</div>
+				<div class="col-lg-5">
+					<div class="banner-image">
+						<img src="<?php echo esc_url( $theme_uri . '/assets/img/pexels-3.jpg' ); ?>" alt="Sala de bombas industrial moderna con equipo técnico de acero inoxidable" class="img-fluid">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<!-- SERVICES -->
 	<section class="services-section section-padding" id="servicios">
 		<div class="container site-container">
 			<div class="section-title reveal">
-				<h2>Nuestros Servicios</h2>
-				<p>Venta, ingeniería y ejecución de sistemas de impulsión, con instalación y mantención como respaldo en terreno.</p>
+				<h2>Ingeniería, Proyectos y Respaldo en Terreno</h2>
+				<p>El plus técnico que acompaña cada equipo: desde la planimetría y el dimensionamiento hasta la instalación y mantención preventiva.</p>
 			</div>
 			<div class="row g-4">
 				<div class="col-md-6 col-lg-3">
@@ -151,9 +181,9 @@ $industries = array(
 						<div class="card-top"></div>
 						<div class="card-body">
 							<div class="icon-wrap"><i class="fas fa-wrench"></i></div>
-							<h5>Mantención Preventiva de Salas de Bombas</h5>
-							<p>Contratos y revisiones preventivas de salas de bombas y sistemas de impulsión para reducir fallas y cuidar la continuidad operativa.</p>
-							<a href="https://wa.me/56912345678?text=Quiero%20cotizar%20mantenci%C3%B3n" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
+							<h5>Dimensionamiento y Planimetría de Proyectos</h5>
+							<p>Cálculo hidráulico, planimetría técnica y selección de equipos para proyectos de impulsión industriales, agrícolas y domiciliarios.</p>
+							<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20de%20impulsi%C3%B3n" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
 						</div>
 					</div>
 				</div>
@@ -162,9 +192,9 @@ $industries = array(
 						<div class="card-top"></div>
 						<div class="card-body">
 							<div class="icon-wrap"><i class="fas fa-tools"></i></div>
-							<h5>Servicio Técnico de Bombas</h5>
-							<p>Diagnóstico en terreno, reparación y evaluación de equipos de bombeo para recuperar su operación.</p>
-							<a href="https://wa.me/56912345678?text=Necesito%20reparaci%C3%B3n" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
+							<h5>Proyectos de Energías Renovables y Bombeo Solar</h5>
+							<p>Diseño y suministro de sistemas de bombeo solar fotovoltaico y soluciones de eficiencia energética para una operación continua.</p>
+							<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20de%20bombeo%20solar" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
 						</div>
 					</div>
 				</div>
@@ -173,9 +203,9 @@ $industries = array(
 						<div class="card-top"></div>
 						<div class="card-body">
 							<div class="icon-wrap"><i class="fas fa-water"></i></div>
-							<h5>Dimensionamiento e Instalación de Proyectos</h5>
-							<p>Dimensionamiento e instalación de sistemas de impulsión y bombas para pozos profundos en aplicaciones agrícolas, industriales y domiciliarias.</p>
-							<a href="https://wa.me/56912345678?text=Quiero%20instalar%20pozo" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
+							<h5>Contratos de Mantención de Salas de Bombas</h5>
+							<p>Mantenciones preventivas en salas de bombas y sistemas de impulsión para evitar detenciones y extender la vida útil de los equipos.</p>
+							<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20contrato%20de%20mantenci%C3%B3n" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
 						</div>
 					</div>
 				</div>
@@ -184,9 +214,9 @@ $industries = array(
 						<div class="card-top"></div>
 						<div class="card-body">
 							<div class="icon-wrap"><i class="fas fa-bolt"></i></div>
-							<h5>Hidráulica, Control y Energías Renovables</h5>
-							<p>Sistemas hidráulicos y de control, planimetría y proyectos de bombeo con energías renovables.</p>
-							<a href="https://wa.me/56912345678?text=Necesito%20tablero" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
+							<h5>Instalación, Sistemas Hidráulicos y Servicio Técnico</h5>
+							<p>Montaje en terreno, tableros eléctricos de control, pozos profundos y servicio técnico de bombas con respuesta ante emergencias.</p>
+							<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20instalaci%C3%B3n%20y%20servicio%20t%C3%A9cnico%20de%20bombas" class="btn-more" target="_blank" rel="noopener noreferrer">Cotizar Ahora <i class="fas fa-arrow-right"></i></a>
 						</div>
 					</div>
 				</div>
@@ -215,7 +245,7 @@ $industries = array(
 			<div class="section-heading text-center">
 				<span class="section-eyebrow">Experiencia para cada proyecto</span>
 				<h2>Soluciones por Industria</h2>
-				<p>Explora soluciones diseñadas para las necesidades de tu operación.</p>
+				<p>Equipos, dimensionamiento y control para cada aplicación, con suministro y respaldo técnico en terreno.</p>
 			</div>
 			<div class="industry-grid">
 				<?php foreach ( $industries as $industry ) : ?>
@@ -236,38 +266,12 @@ $industries = array(
 		</div>
 	</section>
 
-	<!-- TIENDA BANNER -->
-	<section class="tienda-banner section-padding" id="tienda-banner">
-		<svg class="hydraulic-wave dark-section-wave catalog-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 H1440 V26 C1260,58 1130,60 960,38 C770,13 650,10 470,38 C300,64 150,58 0,28 Z"></path></svg>
-		<div class="container site-container">
-			<div class="row align-items-center g-5">
-				<div class="col-lg-7">
-					<span class="banner-badge">TIENDA ONLINE &amp; CATÁLOGO</span>
-					<h2>Encuentra Equipos de Bombeo y Repuestos Técnicos</h2>
-					<p class="banner-desc">Explora un catálogo de 500–580 equipos, repuestos y soluciones: bombas sumergibles, tableros, variadores de frecuencia y equipos solares, con despacho a todo Chile.</p>
-					<ul class="category-tags">
-						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'pozo', $shop_url ) ); ?>"><i class="fas fa-water"></i> Bombas de Pozo Profundo</a></li>
-						<li><a href="<?php echo esc_url( add_query_arg( 'categoria', 'tableros', $shop_url ) ); ?>"><i class="fas fa-microchip"></i> Tableros y Control</a></li>
-						<li><a href="<?php echo esc_url( add_query_arg( 'q', 'solar', $shop_url ) ); ?>"><i class="fas fa-solar-panel"></i> Equipos Solares</a></li>
-						<li><a href="<?php echo esc_url( add_query_arg( 'q', 'piscina', $shop_url ) ); ?>"><i class="fas fa-swimming-pool"></i> Sistemas de Piscina</a></li>
-					</ul>
-					<a href="<?php echo esc_url( $categorias_url ); ?>" class="btn-tienda">Explorar Catálogo Completo <i class="fas fa-arrow-right"></i></a>
-				</div>
-				<div class="col-lg-5">
-					<div class="banner-image">
-						<img src="<?php echo esc_url( $theme_uri . '/assets/img/pexels-3.jpg' ); ?>" alt="Sala de bombas industrial moderna con equipo técnico de acero inoxidable" class="img-fluid">
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
 	<!-- WHY US -->
 	<section class="why-section section-padding" id="nosotros">
 		<div class="container site-container">
 			<div class="section-title reveal">
 				<h2>¿Por Qué Elegirnos?</h2>
-				<p>8+ Años de Experiencia en venta, dimensionamiento e instalación para los sectores agrícola, industrial y domiciliario en Chile.</p>
+				<p>8+ Años de Experiencia: compras el equipo correcto, respaldado por ingenieros y técnicos que lo dimensionan, instalan y mantienen en terreno.</p>
 			</div>
 			<div class="why-content">
 				<div class="row g-5 align-items-center">
@@ -285,29 +289,29 @@ $industries = array(
 							<div class="why-item">
 								<div class="check-icon"><i class="fas fa-check"></i></div>
 								<div>
-									<h6>Diagnóstico Certero</h6>
-									<p>Utilizamos tecnología de última generación para identificar el problema real de tu sistema de bombeo.</p>
+									<h6>El Equipo Correcto para tu Proyecto</h6>
+									<p>Nuestro equipo técnico dimensiona y selecciona los equipos según caudal, presión y condiciones de operación.</p>
 								</div>
 							</div>
 							<div class="why-item">
 								<div class="check-icon"><i class="fas fa-check"></i></div>
 								<div>
-									<h6>Repuestos Originales</h6>
-									<p>Trabajamos exclusivamente con repuestos y equipos originales que garantizan la más larga duración.</p>
+									<h6>Ingeniería que Acompaña la Venta</h6>
+									<p>Apoyamos proyectos con dimensionamiento hidráulico, planimetría y alternativas de energías renovables.</p>
 								</div>
 							</div>
 							<div class="why-item">
 								<div class="check-icon"><i class="fas fa-check"></i></div>
 								<div>
-									<h6>Experiencia y Capacitación Continua</h6>
-									<p>Abordamos cada proyecto con experiencia en bombeo, diagnóstico y selección de equipos.</p>
+									<h6>Instalación y Mantención en Terreno</h6>
+									<p>Instalamos los sistemas y ofrecemos contratos de mantención preventiva para salas de bombas e impulsión.</p>
 								</div>
 							</div>
 							<div class="why-item">
 								<div class="check-icon"><i class="fas fa-check"></i></div>
 								<div>
-									<h6>Respuesta Rápida ante Emergencias</h6>
-									<p>Estamos disponibles 24/7 para resolver situaciones urgentes en menos de 2 horas.</p>
+									<h6>Soporte para tu Operación</h6>
+									<p>Servicio técnico de bombas y respuesta ante emergencias en redes industriales, agrícolas y domiciliarias.</p>
 								</div>
 							</div>
 						</div>
@@ -383,11 +387,11 @@ $industries = array(
 		<div class="container site-container position-relative" style="z-index:2;">
 			<div class="row align-items-center">
 				<div class="col-lg-7 mb-4 mb-lg-0">
-					<h2 class="mb-3">Cotiza equipos y desarrolla tu proyecto</h2>
-					<p>Te apoyamos con dimensionamiento, planimetría, instalación y contratos de mantención. Ante una emergencia, también coordinamos atención en terreno.</p>
+					<h2 class="mb-3">Cotiza equipos, desarrolla proyectos y asegura su operación</h2>
+					<p>Solicita una cotización de equipos, desarrolla un proyecto industrial o consulta por contratos de mantención de salas de bombas.</p>
 				</div>
 				<div class="col-lg-5 text-lg-end">
-					<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20equipos%20o%20dimensionar%20un%20proyecto" class="btn-emergency" target="_blank" rel="noopener noreferrer">
+					<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20equipos%2C%20desarrollar%20un%20proyecto%20o%20consultar%20mantenci%C3%B3n" class="btn-emergency" target="_blank" rel="noopener noreferrer">
 						<div class="emergency-pulse"></div>
 						<i class="fab fa-whatsapp"></i> Hablar con un Asesor Ahora
 					</a>

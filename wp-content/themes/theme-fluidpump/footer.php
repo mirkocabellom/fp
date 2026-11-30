@@ -29,11 +29,11 @@ defined( 'ABSPATH' ) || exit;
 			<div class="col-lg-3 col-md-4">
 				<h5>Servicios</h5>
 				<ul>
+					<li><i class="fas fa-water"></i> Venta de Equipos y Sistemas de Impulsión</li>
+					<li><i class="fas fa-ruler-combined"></i> Dimensionamiento y Planimetría</li>
 					<li><i class="fas fa-wrench"></i> Contratos de Mantención de Salas de Bombas</li>
-					<li><i class="fas fa-tools"></i> Servicio Técnico de Bombas</li>
-					<li><i class="fas fa-water"></i> Sistemas y Proyectos de Impulsión</li>
-					<li><i class="fas fa-bolt"></i> Dimensionamiento, Planimetría y Control</li>
-					<li><i class="fas fa-solar-panel"></i> Proyectos de Energías Renovables</li>
+					<li><i class="fas fa-microchip"></i> Tableros y Control</li>
+					<li><i class="fas fa-solar-panel"></i> Energías Renovables y Bombeo Solar</li>
 				</ul>
 			</div>
 			<div class="col-lg-3 col-md-4">

@@ -296,12 +296,12 @@ document.addEventListener('DOMContentLoaded', function () {
             products: [['fa-arrow-down','Bombas de pozo profundo','Equipos sumergibles para pozos y captaciones.','pozo'],['fa-faucet-drip','Bombas de superficie','Impulsión para riego, estanques y abastecimiento.','superficie'],['fa-microchip','Tableros y control','Protección y control para motores de bombeo.','tableros']], image: window.fluidpumpData.themeUrl + '/assets/img/pexels-2.jpg'
         },
         industrias: {
-            title: 'Industrias y Plantas', intro: 'Sistemas hidráulicos, control y soporte técnico para proteger la continuidad de los procesos productivos.',
+            title: 'Industrias y Plantas', intro: 'Licitaciones, dimensionamiento, suministro de equipos y control para sistemas hidráulicos industriales.',
             challengeTitle: 'Confiabilidad para procesos que no pueden detenerse', challenge: 'Una falla de bombeo puede afectar producción, seguridad y continuidad. La selección de equipos y su control deben responder a cada proceso.',
             points: ['Selección técnica para condiciones de operación específicas.', 'Protecciones eléctricas y control de equipos.', 'Planificación de mantención y respuesta técnica especializada.'],
             responseTitle: 'Ingeniería, suministro y respaldo en terreno', response: 'Desarrollamos proyectos de impulsión con dimensionamiento, planimetría y suministro de equipos; completamos la solución con instalación y contratos de mantención.',
             services: [['fa-industry','Dimensionamiento de sistemas de impulsión'],['fa-bolt','Planimetría, tableros y control'],['fa-headset','Instalación y mantención preventiva']],
-            category: 'tableros', productsIntro: 'Control eléctrico y equipos de bombeo para aplicaciones industriales.',
+            category: 'tableros', productsIntro: 'Equipos de bombeo, tableros y control para proyectos y aplicaciones industriales.',
             products: [['fa-microchip','Tableros y control','Protección, automatización y operación de equipos.','tableros'],['fa-gears','Bombas de superficie','Equipos para procesos y sistemas de circulación.','superficie'],['fa-droplet','Bombas de achique','Drenaje y manejo de aguas para instalaciones y faenas.','achique']], image: window.fluidpumpData.themeUrl + '/assets/img/pexels-3.jpg'
         }
     };
