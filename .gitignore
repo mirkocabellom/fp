@@ -1,0 +1,19 @@
+# Proteger credenciales locales
+wp-config.php
+
+# Ignorar núcleo de WordPress (opcional: quita estas líneas si quieres versionar todo WP)
+/wp-admin/
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# Ignorar archivos multimedia subidos y caché
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+
+# Mantener rastreado tu tema y plugins específicos
+!/wp-content/themes/theme-fluidpump/
