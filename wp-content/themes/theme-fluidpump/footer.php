@@ -20,10 +20,14 @@ defined( 'ABSPATH' ) || exit;
 				<h5>Enlaces</h5>
 				<ul>
 					<li><a href="<?php echo esc_url( home_url( '/#inicio' ) ); ?>"><i class="fas fa-chevron-right"></i> Inicio</a></li>
-					<li><a href="<?php echo esc_url( home_url( '/#nosotros' ) ); ?>"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#confianza' ) ); ?>"><i class="fas fa-chevron-right"></i> Nuestra experiencia</a></li>
+					<li><a href="<?php echo esc_url( fluidpump_shop_url() ); ?>"><i class="fas fa-chevron-right"></i> Catálogo</a></li>
 					<li><a href="<?php echo esc_url( home_url( '/#servicios' ) ); ?>"><i class="fas fa-chevron-right"></i> Servicios</a></li>
-					<li><a href="<?php echo esc_url( fluidpump_shop_url() ); ?>"><i class="fas fa-chevron-right"></i> Productos</a></li>
-					<li><a href="<?php echo esc_url( home_url( '/#testimonios' ) ); ?>"><i class="fas fa-chevron-right"></i> Casos de Éxito</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#marcas' ) ); ?>"><i class="fas fa-chevron-right"></i> Marcas</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#industrias' ) ); ?>"><i class="fas fa-chevron-right"></i> Industrias</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#nosotros' ) ); ?>"><i class="fas fa-chevron-right"></i> ¿Por qué elegirnos?</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#testimonios' ) ); ?>"><i class="fas fa-chevron-right"></i> Testimonios</a></li>
+					<li><a href="<?php echo esc_url( home_url( '/#contacto' ) ); ?>"><i class="fas fa-chevron-right"></i> Contacto</a></li>
 				</ul>
 			</div>
 			<div class="col-lg-3 col-md-4">

@@ -70,7 +70,7 @@
 .producto-thumbs img:hover,
 .producto-thumbs img.active {
     border-color: var(--accent-blue);
-    box-shadow: 0 2px 8px rgba(0,102,204,0.2);
+    box-shadow: 0 2px 8px rgba(0,130,200,0.2);
 }
 
 /* Info del producto */
@@ -101,7 +101,7 @@
 }
 
 .badge-stock {
-    background: #25D366;
+    background: #1B6B5A;
     color: var(--white);
     font-size: 0.7rem;
     font-weight: 700;
@@ -139,8 +139,8 @@
 
 /* Precio */
 .producto-precio-block {
-    background: linear-gradient(135deg, rgba(0,102,204,0.06), rgba(0,102,204,0.02));
-    border: 1px solid rgba(0,102,204,0.12);
+    background: linear-gradient(135deg, rgba(0,130,200,0.06), rgba(0,130,200,0.02));
+    border: 1px solid rgba(0,130,200,0.12);
     border-radius: var(--radius-md);
     padding: 18px 22px;
     margin-bottom: 24px;
@@ -196,7 +196,7 @@
 .producto-select:focus {
     outline: none;
     border-color: var(--accent-blue);
-    box-shadow: 0 0 0 3px rgba(0,102,204,0.12);
+    box-shadow: 0 0 0 3px rgba(0,130,200,0.12);
 }
 
 /* Cantidad */
@@ -221,7 +221,7 @@
 }
 
 .qty-selector button:hover {
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
     color: var(--white);
 }
 
@@ -264,13 +264,13 @@
     padding: 14px 28px;
     border-radius: 50px;
     border: none;
-    box-shadow: 0 4px 16px rgba(11,60,93,0.25);
+    box-shadow: 0 4px 16px rgba(8,36,54,0.25);
     transition: var(--transition);
 }
 
 .btn-add-cart:hover {
-    background: var(--accent-blue);
-    box-shadow: 0 6px 24px rgba(0,102,204,0.35);
+    background: var(--accent-blue-hover);
+    box-shadow: 0 6px 24px rgba(0,130,200,0.35);
     transform: translateY(-2px);
     color: var(--white);
 }
@@ -280,20 +280,20 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
-    background: #25D366;
+    background: #1B6B5A;
     color: var(--white);
     font-weight: 600;
     font-size: 1rem;
     padding: 14px 28px;
     border-radius: 50px;
     border: none;
-    box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+    box-shadow: 0 4px 16px rgba(39,158,123,0.3);
     transition: var(--transition);
 }
 
 .btn-whatsapp-prod:hover {
-    background: #1da851;
-    box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+    background: #236D82;
+    box-shadow: 0 6px 24px rgba(39,158,123,0.4);
     transform: translateY(-2px);
     color: var(--white);
 }
@@ -434,7 +434,7 @@
 }
 
 .btn-download:hover {
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
     color: var(--white);
     transform: translateY(-1px);
 }
@@ -532,7 +532,7 @@
 }
 
 .related-card .btn-add-related:hover {
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
     color: var(--white);
 }
 

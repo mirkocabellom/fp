@@ -105,7 +105,7 @@ $industries = array(
 	</section>
 
 	<!-- TRUST BAND -->
-	<section class="trust-band section-padding">
+	<section class="trust-band section-padding" id="confianza">
 		<div class="container site-container">
 			<div class="row g-4">
 				<div class="col-6 col-lg-3">
@@ -227,7 +227,7 @@ $industries = array(
 	</section>
 
 	<!-- MARCAS ALIADAS -->
-	<section class="brand-strip section-padding" aria-labelledby="brand-strip-title">
+	<section class="brand-strip section-padding" id="marcas" aria-labelledby="brand-strip-title">
 		<div class="container site-container">
 			<div class="section-title reveal">
 				<h2 id="brand-strip-title">Marcas que respaldan cada solución</h2>

@@ -19,7 +19,7 @@
 }
 
 .checkout-header h1 i {
-    color: #25D366;
+    color: #1B6B5A;
     font-size: 1.3rem;
 }
 
@@ -74,7 +74,7 @@
 .checkout-form-card .block-title .block-num {
     width: 28px;
     height: 28px;
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
     color: var(--white);
     border-radius: 50%;
     display: flex;
@@ -121,7 +121,7 @@
 .form-input-checkout:focus {
     outline: none;
     border-color: var(--accent-blue);
-    box-shadow: 0 0 0 3px rgba(0,102,204,0.1);
+    box-shadow: 0 0 0 3px rgba(0,130,200,0.1);
 }
 
 .form-input-checkout::placeholder {
@@ -198,7 +198,7 @@ select.form-input-checkout {
 
 .shipping-option:has(input:checked) {
     border-color: var(--accent-blue);
-    background: rgba(0,102,204,0.04);
+    background: rgba(0,130,200,0.04);
 }
 
 .shipping-option input[type="radio"] {
@@ -229,7 +229,7 @@ select.form-input-checkout {
 }
 
 .shipping-option .ship-price.free {
-    color: #25D366;
+    color: #1B6B5A;
 }
 
 /* Payment */
@@ -240,7 +240,7 @@ select.form-input-checkout {
     padding: 16px 18px;
     border: 2px solid var(--accent-blue);
     border-radius: var(--radius-sm);
-    background: rgba(0,102,204,0.03);
+    background: rgba(0,130,200,0.03);
 }
 
 .payment-option input[type="radio"] {
@@ -378,7 +378,7 @@ select.form-input-checkout {
 }
 
 .coupon-block .btn-coupon:hover {
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
 }
 
 .coupon-success {
@@ -386,7 +386,7 @@ select.form-input-checkout {
     align-items: center;
     gap: 6px;
     font-size: 0.8rem;
-    color: #25D366;
+    color: #1B6B5A;
     font-weight: 600;
     margin-bottom: 12px;
 }
@@ -417,7 +417,7 @@ select.form-input-checkout {
 }
 
 .order-totals .total-row.discount .value {
-    color: #25D366;
+    color: #1B6B5A;
 }
 
 .order-totals .total-row.grand {
@@ -447,20 +447,20 @@ select.form-input-checkout {
     gap: 10px;
     margin-top: 20px;
     padding: 16px 24px;
-    background: var(--warning-orange);
+    background: var(--accent-blue-hover);
     color: var(--white);
     font-weight: 700;
     font-size: 1rem;
     border-radius: 50px;
     border: none;
-    box-shadow: 0 4px 20px rgba(255,107,0,0.35);
+    box-shadow: 0 4px 20px rgba(0,130,200,0.35);
     transition: var(--transition);
     cursor: pointer;
 }
 
 .btn-pay:hover {
-    background: #e85d00;
-    box-shadow: 0 6px 28px rgba(255,107,0,0.5);
+    background: var(--technical-teal);
+    box-shadow: 0 6px 28px rgba(0,95,163,0.45);
     transform: translateY(-2px);
     color: var(--white);
 }

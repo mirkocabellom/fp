@@ -93,7 +93,7 @@
 .search-box input:focus {
     outline: none;
     border-color: var(--accent-blue);
-    box-shadow: 0 0 0 3px rgba(0,102,204,0.1);
+    box-shadow: 0 0 0 3px rgba(0,130,200,0.1);
 }
 
 .search-box input::placeholder {
@@ -290,7 +290,7 @@
 }
 
 .tienda-product-card .badge-stock {
-    background: #25D366;
+    background: #1B6B5A;
     color: var(--white);
     font-size: 0.65rem;
     font-weight: 700;
@@ -382,7 +382,7 @@
 }
 
 .tienda-product-card .btn-ver-producto:hover {
-    background: var(--accent-blue);
+    background: var(--accent-blue-hover);
     color: var(--white);
 }
 
@@ -393,7 +393,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #25D366;
+    background: #1B6B5A;
     color: var(--white);
     border-radius: var(--radius-sm);
     border: none;
@@ -402,7 +402,7 @@
 }
 
 .tienda-product-card .btn-wa-quick:hover {
-    background: #1da851;
+    background: #236D82;
     transform: translateY(-1px);
 }
 
@@ -508,7 +508,7 @@
 .tienda-product-card .card-specs span { display: inline-flex; align-items: center; min-height: 25px; padding: 4px 9px; border: 1px solid #e1e8ee; border-radius: 6px; background: #f5f8fa; color: var(--primary-dark); font-size: .68rem; font-weight: 600; }
 .tienda-product-card .card-specs span::before { content: '\f0a0'; margin-right: 5px; color: var(--accent-blue); font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: .62rem; }
 .tienda-product-card .btn-add-card { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 10px; border: 1px solid var(--accent-blue); border-radius: var(--radius-sm); color: var(--accent-blue); font-size: .76rem; font-weight: 700; text-decoration: none; white-space: nowrap; transition: .2s; }
-.tienda-product-card .btn-add-card:hover { background: var(--accent-blue); color: white; }
+.tienda-product-card .btn-add-card:hover { background: var(--accent-blue-hover); color: white; }
 .tienda-product-card .card-actions { gap: 6px; }
 .tienda-product-card .btn-ver-producto { padding-inline: 8px; font-size: .74rem; }
 @media (max-width: 575.98px) { .tienda-product-card .btn-add-card span { display: none; } .tienda-product-card .btn-add-card { min-width: 38px; padding: 0 8px; } }

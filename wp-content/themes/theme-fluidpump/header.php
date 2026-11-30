@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 </div>
 
 <header class="site-header">
-<nav class="navbar navbar-expand-lg navbar-main">
+<nav class="navbar navbar-expand-xl navbar-main">
 	<div class="container site-container">
 		<a class="navbar-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'FluidPump, inicio', 'fluidpump' ); ?>">
 			<img src="<?php echo esc_url( get_template_directory_uri() . '/LOGO.png' ); ?>" alt="" class="brand-icon">
@@ -29,11 +29,11 @@ defined( 'ABSPATH' ) || exit;
 
 		<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
 			<ul class="navbar-nav align-items-lg-center">
-				<li class="nav-item"><a class="nav-link<?php echo is_front_page() ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#inicio' ) ); ?>">Inicio</a></li>
-				<li class="nav-item"><a class="nav-link<?php echo is_page( 'soluciones' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#industrias' ) ); ?>">Soluciones</a></li>
-				<li class="nav-item"><a class="nav-link<?php echo is_page( 'categorias' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#tienda-banner' ) ); ?>">Catálogo</a></li>
-				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#servicios' ) ); ?>">Servicios</a></li>
-				<li class="nav-item"><a class="nav-link<?php echo is_page( 'cotizacion' ) ? ' active' : ''; ?>" href="<?php echo esc_url( fluidpump_page_url( 'cotizacion' ) ); ?>">Contacto</a></li>
+				<li class="nav-item"><a class="nav-link<?php echo is_front_page() ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Inicio', 'fluidpump' ); ?></a></li>
+				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#tienda-banner' ) ); ?>"><?php esc_html_e( 'Catálogo', 'fluidpump' ); ?></a></li>
+				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#servicios' ) ); ?>"><?php esc_html_e( 'Ingeniería y Servicios', 'fluidpump' ); ?></a></li>
+				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#industrias' ) ); ?>"><?php esc_html_e( 'Industrias', 'fluidpump' ); ?></a></li>
+				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#contacto' ) ); ?>"><?php esc_html_e( 'Cotizar', 'fluidpump' ); ?></a></li>
 				<li class="nav-item ms-lg-2"><a class="nav-link btn-cta-nav" href="https://wa.me/56912345678"><i class="fas fa-bolt me-1"></i> Emergencia 24/7</a></li>
 				<li class="nav-item ms-lg-2"><button class="header-search-toggle" type="button" aria-expanded="false" aria-controls="header-search-modal" aria-label="<?php esc_attr_e( 'Buscar productos', 'fluidpump' ); ?>"><i class="fas fa-search" aria-hidden="true"></i></button></li>
 				<li class="nav-item ms-lg-2"><?php echo fluidpump_cart_link(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Markup is escaped by the helper. ?></li>

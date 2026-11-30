@@ -72,21 +72,29 @@ window.addEventListener('scroll', function() {
     }
 });
 
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+// Smooth scroll for same-page links, including WordPress home URLs such as /#servicios.
+document.querySelectorAll('.navbar-main a[href*="#"]').forEach(function(anchor) {
     anchor.addEventListener('click', function(e) {
-        var target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            e.preventDefault();
-            var offset = 70;
-            var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-            window.scrollTo({ top: top, behavior: 'smooth' });
-            // Close mobile menu
-            var navCollapse = document.querySelector('.navbar-collapse');
-            if (navCollapse && navCollapse.classList.contains('show') && window.bootstrap) {
-                var collapse = bootstrap.Collapse.getInstance(navCollapse);
-                if (collapse) collapse.hide();
-            }
+        var destination = new URL(this.href, window.location.href);
+        var currentPath = window.location.pathname.replace(/\/$/, '') || '/';
+        var destinationPath = destination.pathname.replace(/\/$/, '') || '/';
+        if (destination.origin !== window.location.origin || destinationPath !== currentPath || !destination.hash) return;
+
+        var target = document.getElementById(decodeURIComponent(destination.hash.slice(1)));
+        if (!target) return;
+
+        e.preventDefault();
+        window.history.pushState(null, '', destination.pathname + destination.search + destination.hash);
+        var navbar = document.querySelector('.navbar-main');
+        var offset = (navbar ? navbar.offsetHeight : 0) + 10;
+        var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+
+        var navCollapse = document.querySelector('.navbar-collapse');
+        if (navCollapse && navCollapse.classList.contains('show') && window.bootstrap) {
+            var collapse = bootstrap.Collapse.getInstance(navCollapse);
+            if (!collapse) collapse = new bootstrap.Collapse(navCollapse, { toggle: false });
+            collapse.hide();
         }
     });
 });
@@ -175,13 +183,21 @@ function clearFilters() {
 
 // Active nav link on scroll
 var sections = document.querySelectorAll('section[id]');
-window.addEventListener('scroll', function() {
+function updateActiveNavLink() {
     var scrollY = window.pageYOffset;
+    var navLinks = Array.from(document.querySelectorAll('.navbar-main .nav-link[href*="#"], .navbar-main .nav-link[href]'));
+    navLinks.forEach(function(link) { link.classList.remove('active'); });
     sections.forEach(function(section) {
         var sectionHeight = section.offsetHeight;
         var sectionTop = section.offsetTop - 100;
         var sectionId = section.getAttribute('id');
-        var navLink = document.querySelector('.navbar-main .nav-link[href="#' + sectionId + '"]');
+        var navLink = navLinks.find(function(link) {
+            var destination = new URL(link.href, window.location.href);
+            var destinationPath = destination.pathname.replace(/\/$/, '') || '/';
+            var currentPath = window.location.pathname.replace(/\/$/, '') || '/';
+            var matchesSection = destination.hash === '#' + sectionId || (!destination.hash && sectionId === 'inicio');
+            return destination.origin === window.location.origin && destinationPath === currentPath && matchesSection;
+        });
         if (navLink) {
             if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
                 navLink.classList.add('active');
@@ -190,7 +206,9 @@ window.addEventListener('scroll', function() {
             }
         }
     });
-});
+}
+window.addEventListener('scroll', updateActiveNavLink);
+window.addEventListener('load', updateActiveNavLink);
 
 // Catálogo: búsqueda global, filtros de categoría y acceso desde tarjetas visuales.
 document.addEventListener('DOMContentLoaded', function () {
