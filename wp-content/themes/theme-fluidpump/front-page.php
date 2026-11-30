@@ -8,6 +8,7 @@ $theme_uri      = get_template_directory_uri();
 $shop_url       = fluidpump_shop_url();
 $soluciones_url = fluidpump_page_url( 'soluciones' );
 $categorias_url = fluidpump_page_url( 'categorias' );
+$cotizacion_url = fluidpump_page_url( 'cotizacion' );
 
 $brand_logos = array(
 	'pedrollo-logo-chile-removebg-preview.png'         => 'Pedrollo',
@@ -99,6 +100,7 @@ $industries = array(
 			<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20equipo%20o%20proyecto%20de%20bombeo" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
 				<i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
 			</a>
+			<a class="hero-email-link" href="<?php echo esc_url( $cotizacion_url ); ?>">Completa el formulario de cotización</a>
 		</div>
 	</section>
 
@@ -173,7 +175,7 @@ $industries = array(
 		<div class="container site-container">
 			<div class="section-title reveal">
 				<h2>Ingeniería, Proyectos y Respaldo en Terreno</h2>
-				<p>El plus técnico que acompaña cada equipo: desde la planimetría y el dimensionamiento hasta la instalación y mantención preventiva.</p>
+				<p>El plus técnico que acompaña cada equipo: desde la planimetría y el dimensionamiento hasta la instalación y mantención preventiva. Solicita cotizaciones formales y proyectos de energías renovables mediante el <a href="<?php echo esc_url( $cotizacion_url ); ?>">formulario de cotización</a> o por <a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20de%20bombeo" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p>
 			</div>
 			<div class="row g-4">
 				<div class="col-md-6 col-lg-3">
@@ -391,10 +393,15 @@ $industries = array(
 					<p>Solicita una cotización de equipos, desarrolla un proyecto industrial o consulta por contratos de mantención de salas de bombas.</p>
 				</div>
 				<div class="col-lg-5 text-lg-end">
-					<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20equipos%2C%20desarrollar%20un%20proyecto%20o%20consultar%20mantenci%C3%B3n" class="btn-emergency" target="_blank" rel="noopener noreferrer">
-						<div class="emergency-pulse"></div>
-						<i class="fab fa-whatsapp"></i> Hablar con un Asesor Ahora
-					</a>
+					<div class="contact-actions">
+						<a href="<?php echo esc_url( $cotizacion_url ); ?>" class="btn-contact-email">
+							<i class="fas fa-file-lines"></i> Formulario de Cotización
+						</a>
+						<a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20equipos%2C%20desarrollar%20un%20proyecto%20o%20consultar%20mantenci%C3%B3n" class="btn-emergency" target="_blank" rel="noopener noreferrer">
+							<div class="emergency-pulse"></div>
+							<i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+						</a>
+					</div>
 				</div>
 			</div>
 		</div>

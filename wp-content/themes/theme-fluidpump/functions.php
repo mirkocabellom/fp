@@ -169,3 +169,66 @@ function fluidpump_enqueue_assets() {
 	wp_add_inline_script( 'fluidpump-scripts', 'window.fluidpumpData = ' . wp_json_encode( $fluidpump_data ) . ';', 'before' );
 }
 add_action( 'wp_enqueue_scripts', 'fluidpump_enqueue_assets' );
+
+/** Process the public equipment and project quotation form. */
+function fluidpump_handle_cotizacion_submission() {
+	check_admin_referer( 'fluidpump_cotizacion', 'fluidpump_cotizacion_nonce' );
+
+	$get_post_value = static function ( $key ) {
+		return isset( $_POST[ $key ] ) && is_string( $_POST[ $key ] ) ? wp_unslash( $_POST[ $key ] ) : '';
+	};
+
+	$name        = sanitize_text_field( $get_post_value( 'nombre' ) );
+	$company     = sanitize_text_field( $get_post_value( 'empresa' ) );
+	$email       = sanitize_email( $get_post_value( 'correo' ) );
+	$phone       = sanitize_text_field( $get_post_value( 'telefono' ) );
+	$sector      = sanitize_text_field( $get_post_value( 'sector' ) );
+	$request     = sanitize_text_field( $get_post_value( 'tipo_solicitud' ) );
+	$details     = sanitize_textarea_field( $get_post_value( 'detalles' ) );
+	$sectors     = array( 'Industrias y Plantas', 'Sector Agrícola', 'Edificios y Condominios', 'Otro' );
+	$requests    = array( 'Cotización de Equipos', 'Dimensionamiento y Planimetría', 'Proyecto de Energías Renovables', 'Contrato de Mantención / Terreno', 'Consulta General' );
+	$contact_url = fluidpump_page_url( 'cotizacion' );
+
+	if ( '' === $name || ! is_email( $email ) || '' === $details || ! in_array( $sector, $sectors, true ) || ! in_array( $request, $requests, true ) ) {
+		wp_safe_redirect( add_query_arg( 'estado', 'error', $contact_url ) );
+		exit;
+	}
+
+	$recipient = sanitize_email( get_option( 'admin_email' ) );
+	if ( ! is_email( $recipient ) ) {
+		$recipient = 'ventas@fluidpump.cl';
+	}
+
+	$subject = sprintf(
+		/* translators: %s: quotation request type. */
+		__( '[FluidPump] Solicitud comercial: %s', 'fluidpump' ),
+		$request
+	);
+	$message = implode(
+		"\n",
+		array(
+			__( 'Nueva solicitud desde el formulario de contacto y cotización:', 'fluidpump' ),
+			'',
+			sprintf( __( 'Nombre: %s', 'fluidpump' ), $name ),
+			sprintf( __( 'Empresa / Organización / Campo: %s', 'fluidpump' ), $company ? $company : __( 'No indicado', 'fluidpump' ) ),
+			sprintf( __( 'Correo: %s', 'fluidpump' ), $email ),
+			sprintf( __( 'Teléfono: %s', 'fluidpump' ), $phone ? $phone : __( 'No indicado', 'fluidpump' ) ),
+			sprintf( __( 'Sector: %s', 'fluidpump' ), $sector ),
+			sprintf( __( 'Tipo de solicitud: %s', 'fluidpump' ), $request ),
+			'',
+			__( 'Detalles del proyecto o requerimiento:', 'fluidpump' ),
+			$details,
+		)
+	);
+	$headers = array(
+		'Content-Type: text/plain; charset=UTF-8',
+		'Reply-To: ' . $email,
+	);
+
+	$sent = wp_mail( $recipient, $subject, $message, $headers );
+	$status      = $sent ? 'enviado' : 'envio';
+	wp_safe_redirect( add_query_arg( 'estado', $status, $contact_url ) );
+	exit;
+}
+add_action( 'admin_post_nopriv_fluidpump_cotizacion', 'fluidpump_handle_cotizacion_submission' );
+add_action( 'admin_post_fluidpump_cotizacion', 'fluidpump_handle_cotizacion_submission' );

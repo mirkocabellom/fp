@@ -15,20 +15,13 @@ defined( 'ABSPATH' ) || exit;
 	<span class="scroll-flow-track"><span class="scroll-flow-fill" id="scrollFlowFill"></span></span>
 </div>
 
-<nav class="navbar navbar-expand-lg navbar-main sticky-top">
+<header class="site-header">
+<nav class="navbar navbar-expand-lg navbar-main">
 	<div class="container site-container">
 		<a class="navbar-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'FluidPump, inicio', 'fluidpump' ); ?>">
 			<img src="<?php echo esc_url( get_template_directory_uri() . '/LOGO.png' ); ?>" alt="" class="brand-icon">
 			<span class="brand-wordmark">Fluid<span>Pump</span></span>
 		</a>
-
-		<form class="navbar-search" action="<?php echo esc_url( fluidpump_shop_url() ); ?>" method="get" role="search">
-			<label class="visually-hidden" for="navSearch"><?php esc_html_e( 'Buscar en el catálogo', 'fluidpump' ); ?></label>
-			<i class="fas fa-search" aria-hidden="true"></i>
-			<input id="navSearch" type="search" name="s" placeholder="<?php esc_attr_e( 'Buscar bombas, modelos o SKU...', 'fluidpump' ); ?>">
-			<input type="hidden" name="post_type" value="product">
-			<button type="submit" aria-label="<?php esc_attr_e( 'Buscar', 'fluidpump' ); ?>"><i class="fas fa-arrow-right"></i></button>
-		</form>
 
 		<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="<?php esc_attr_e( 'Abrir menú', 'fluidpump' ); ?>">
 			<i class="fas fa-bars" style="font-size:1.3rem;color:var(--primary-dark);"></i>
@@ -40,10 +33,29 @@ defined( 'ABSPATH' ) || exit;
 				<li class="nav-item"><a class="nav-link<?php echo is_page( 'soluciones' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#industrias' ) ); ?>">Soluciones</a></li>
 				<li class="nav-item"><a class="nav-link<?php echo is_page( 'categorias' ) ? ' active' : ''; ?>" href="<?php echo esc_url( home_url( '/#tienda-banner' ) ); ?>">Catálogo</a></li>
 				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#servicios' ) ); ?>">Servicios</a></li>
-				<li class="nav-item"><a class="nav-link" href="<?php echo esc_url( home_url( '/#contacto' ) ); ?>">Contacto</a></li>
+				<li class="nav-item"><a class="nav-link<?php echo is_page( 'cotizacion' ) ? ' active' : ''; ?>" href="<?php echo esc_url( fluidpump_page_url( 'cotizacion' ) ); ?>">Contacto</a></li>
 				<li class="nav-item ms-lg-2"><a class="nav-link btn-cta-nav" href="https://wa.me/56912345678"><i class="fas fa-bolt me-1"></i> Emergencia 24/7</a></li>
+				<li class="nav-item ms-lg-2"><button class="header-search-toggle" type="button" aria-expanded="false" aria-controls="header-search-modal" aria-label="<?php esc_attr_e( 'Buscar productos', 'fluidpump' ); ?>"><i class="fas fa-search" aria-hidden="true"></i></button></li>
 				<li class="nav-item ms-lg-2"><?php echo fluidpump_cart_link(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Markup is escaped by the helper. ?></li>
 			</ul>
 		</div>
 	</div>
 </nav>
+</header>
+
+<div class="header-search-modal" id="header-search-modal" role="dialog" aria-modal="true" aria-labelledby="header-search-title" hidden>
+	<div class="header-search-dialog">
+		<div class="header-search-modal-header">
+			<h2 id="header-search-title"><?php esc_html_e( 'Buscar en el catálogo', 'fluidpump' ); ?></h2>
+			<button class="header-search-close" type="button" aria-label="<?php esc_attr_e( 'Cerrar buscador', 'fluidpump' ); ?>"><span aria-hidden="true">&times;</span></button>
+		</div>
+		<form class="header-search-form" action="<?php echo esc_url( fluidpump_shop_url() ); ?>" method="get" role="search">
+			<label class="visually-hidden" for="headerProductSearch"><?php esc_html_e( 'Buscar productos en el catálogo', 'fluidpump' ); ?></label>
+			<div class="header-search-input-group">
+				<input id="headerProductSearch" type="search" name="s" placeholder="<?php esc_attr_e( 'Buscar bombas, tableros, repuestos o modelos...', 'fluidpump' ); ?>" autocomplete="off">
+				<button type="submit"><?php esc_html_e( 'Buscar', 'fluidpump' ); ?></button>
+			</div>
+			<input type="hidden" name="post_type" value="product">
+		</form>
+	</div>
+</div>

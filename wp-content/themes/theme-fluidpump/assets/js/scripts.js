@@ -10,6 +10,57 @@ window.fluidpumpData = window.fluidpumpData || {
     solutionsUrl: 'soluciones.html'
 };
 
+// Modal de búsqueda del catálogo.
+(function () {
+    var toggle = document.querySelector('.header-search-toggle');
+    var modal = document.getElementById('header-search-modal');
+    var closeButton = document.querySelector('.header-search-close');
+    var searchInput = document.getElementById('headerProductSearch');
+    var closeTimer;
+    if (!toggle || !modal || !closeButton) return;
+
+    function openSearch() {
+        window.clearTimeout(closeTimer);
+        modal.hidden = false;
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        window.requestAnimationFrame(function () {
+            modal.classList.add('is-open');
+            if (searchInput) searchInput.focus();
+        });
+    }
+
+    function closeSearch() {
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        modal.classList.remove('is-open');
+        closeTimer = window.setTimeout(function () {
+            if (toggle.getAttribute('aria-expanded') === 'false') modal.hidden = true;
+        }, 180);
+        toggle.focus();
+    }
+
+    toggle.addEventListener('click', function () {
+        if (toggle.getAttribute('aria-expanded') === 'true') {
+            closeSearch();
+        } else {
+            openSearch();
+        }
+    });
+
+    closeButton.addEventListener('click', closeSearch);
+
+    modal.addEventListener('click', function (event) {
+        if (event.target === modal) closeSearch();
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            closeSearch();
+        }
+    });
+})();
+
 // Navbar scroll effect
 window.addEventListener('scroll', function() {
     const navbar = document.querySelector('.navbar-main');

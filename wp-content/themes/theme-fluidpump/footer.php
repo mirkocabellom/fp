@@ -42,13 +42,14 @@ defined( 'ABSPATH' ) || exit;
 					<li><i class="fas fa-map-marker-alt"></i> Santiago, Chile</li>
 					<li><i class="fas fa-phone-alt"></i> +56 9 1234 5678</li>
 					<li><i class="fab fa-whatsapp"></i> WhatsApp 24/7</li>
-					<li><i class="fas fa-envelope"></i> ventas@fluidpump.cl</li>
+					<li><i class="fas fa-envelope"></i> <a class="footer-email" href="<?php echo esc_url( fluidpump_page_url( 'cotizacion' ) ); ?>">Formulario de contacto y cotización</a></li>
 					<li><i class="fas fa-clock"></i> Lun - Vie: 8:00 - 18:00</li>
 				</ul>
 			</div>
 		</div>
 		<div class="footer-bottom">
 			<p>&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> FluidPump. Todos los derechos reservados. | Soluciones en Bombeo para Chile.</p>
+			<p class="footer-credit">Desarrollo Por Mirko Cabello</p>
 		</div>
 	</div>
 </footer>
